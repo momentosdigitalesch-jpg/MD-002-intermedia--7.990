@@ -1,0 +1,346 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+
+    background:
+        radial-gradient(circle at top left, #f1d4dc, transparent 45%),
+        linear-gradient(135deg, #ead5dc, #fff8f1, #e9d8df);
+}
+
+.tarjeta {
+    width: 100%;
+    max-width: 480px;
+    padding: 28px 22px;
+    text-align: center;
+
+    background: linear-gradient(145deg, #fffdf8, #f8e9e9);
+
+    border: 2px solid #c5a66b;
+    border-radius: 12px;
+
+    box-shadow:
+        0 22px 50px rgba(91, 56, 68, 0.20),
+        inset 0 0 25px rgba(255,255,255,0.8);
+
+    animation: entrada 1s ease;
+}
+
+.encabezado {
+    margin-bottom: 25px;
+}
+
+.marca {
+    color: #75465e;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.submarca {
+    display: block;
+    color: #987b82;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.linea {
+    display: block;
+    width: 65%;
+    height: 1px;
+    margin: 15px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c5a66b,
+        transparent
+    );
+}
+
+/* PORTADA CON LA CUMPLEAÑERA */
+
+.portada {
+    position: relative;
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+
+    border: 3px solid #c5a66b;
+    border-radius: 12px;
+
+    box-shadow:
+        0 14px 28px rgba(91,56,68,0.22),
+        0 0 0 5px rgba(197,166,107,0.12);
+
+    background: #e9d5dc;
+}
+
+.portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
+
+    transition: transform 0.8s ease;
+}
+
+.portada:hover img {
+    transform: scale(1.04);
+}
+
+.velo {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 35%,
+        rgba(45,25,35,0.10) 50%,
+        rgba(45,25,35,0.78) 100%
+    );
+}
+
+.texto-portada {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 15px;
+}
+
+.texto-portada span {
+    color: #fff4dc;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-shadow: 0 2px 5px #000;
+}
+
+.texto-portada h1 {
+    color: #fffaf0;
+    font-size: 42px;
+    font-weight: normal;
+    line-height: 1.1;
+    margin: 15px 0;
+
+    text-shadow: 0 3px 12px rgba(0,0,0,0.55);
+}
+
+.estrella {
+    color: #f1d69f;
+    font-size: 25px;
+}
+
+/* CONTENIDO */
+
+.contenido {
+    padding: 28px 5px;
+}
+
+.etiqueta {
+    color: #a17b43;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 18px 0;
+}
+
+.nombre {
+    color: #75465e;
+    font-size: 25px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.separador {
+    color: #c5a66b;
+    margin: 25px auto;
+    font-size: 20px;
+}
+
+.frase {
+    color: #594651;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 28px 10px;
+}
+
+/* BOTONES */
+
+button {
+    padding: 16px 25px;
+
+    color: #fffaf0;
+
+    background: linear-gradient(
+        145deg,
+        #b17b98,
+        #75465e
+    );
+
+    border: 1px solid #d4b779;
+    border-radius: 30px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 0 #593449,
+        0 12px 22px rgba(90,50,70,0.22),
+        inset 0 2px 3px rgba(255,255,255,0.25);
+
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 10px 0 #593449,
+        0 17px 25px rgba(90,50,70,0.25);
+}
+
+button:active {
+    transform: translateY(5px);
+    box-shadow: 0 1px 0 #593449;
+}
+
+/* MENSAJE SORPRESA */
+
+.oculto {
+    display: none;
+}
+
+#sorpresa {
+    padding: 20px 8px;
+    animation: aparecer 0.9s ease;
+}
+
+#sorpresa h2 {
+    color: #75465e;
+    font-size: 26px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+#sorpresa p {
+    color: #594651;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 25px 0;
+}
+
+.galeria img {
+    width: 100%;
+    max-width: 320px;
+    border: 2px solid #c5a66b;
+    border-radius: 12px;
+
+    box-shadow:
+        0 12px 25px rgba(91,56,68,0.18);
+}
+
+.adorno {
+    color: #c5a66b;
+    font-size: 32px;
+    margin: 30px auto;
+}
+
+.firma {
+    color: #a17b43 !important;
+    font-style: italic;
+}
+
+/* PIE DE TARJETA */
+
+footer {
+    margin-top: 35px;
+    color: #987b82;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+footer strong {
+    display: block;
+    color: #75465e;
+    letter-spacing: 3px;
+    margin: 12px 0;
+}
+
+/* ANIMACIONES */
+
+@keyframes entrada {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+    .tarjeta {
+        padding: 22px 14px;
+    }
+
+    .marca {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .portada {
+        height: 380px;
+    }
+
+    .texto-portada h1 {
+        font-size: 34px;
+    }
+
+    .nombre {
+        font-size: 21px;
+    }
+
+    .frase {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
